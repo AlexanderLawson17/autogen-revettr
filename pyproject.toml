@@ -1,0 +1,31 @@
+[project]
+name = "autogen-revettr"
+version = "0.1.0"
+description = "AutoGen tools for Revettr counterparty risk scoring in agentic commerce."
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Alexander Lawson" }]
+readme = "README.md"
+keywords = ["autogen", "revettr", "risk-scoring", "x402", "agentic-commerce"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "revettr>=0.2.0",
+]
+
+[project.optional-dependencies]
+x402 = ["revettr[x402]>=0.2.0"]
+dev = ["pytest>=7.0", "pytest-asyncio>=0.21"]
+
+[project.urls]
+Homepage = "https://github.com/AlexanderLawson17/autogen-revettr"
+Documentation = "https://revettr.com"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
